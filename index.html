@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Image Gallery</h1>
+</header>
+
+<div class="filters" id="filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="nature">Nature</button>
+  <button class="filter-btn" data-filter="urban">Urban</button>
+  <button class="filter-btn" data-filter="portrait">Portrait</button>
+  <button class="filter-btn" data-filter="animal">Animal</button>
+</div>
+
+<section class="gallery" id="gallery"></section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">&times;</button>
+  <div class="lb-counter" id="lbCounter"></div>
+  <button class="lb-btn lb-prev" id="lbPrev">&#8249;</button>
+  <div class="lightbox-inner">
+    <img id="lbImg" src="" alt="">
+    <div class="lightbox-caption">
+      <div class="title" id="lbTitle"></div>
+      <div class="meta" id="lbMeta"></div>
+    </div>
+    <a id="lbDownload" class="lb-download" href="#">Download Image</a>
+  </div>
+  <button class="lb-btn lb-next" id="lbNext">&#8250;</button>
+</div>
+
+<footer>made with ♡ — a JavaScript image gallery</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
